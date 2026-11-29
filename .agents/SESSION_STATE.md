@@ -1,6 +1,6 @@
 # Estado da sessão
 
-**29/11/2026 — Carlos aprovou a seção Cooperchip no YouTube em desktop e mobile e autorizou sua publicação em `newfeature`.**
+**29/11/2026 — Carlos aprovou a seção Cooperchip Academy em desktop e mobile e autorizou a publicação em `newfeature`.**
 
 - **Base publicada.** Carlos aprovou o Gate 1. O commit `3051647` publicou governança e documentação em `newfeature`.
 - **Entrega aprovada.** O MVC dispõe do CSS e do JavaScript do Stitch Blue e das três bibliotecas de gráficos. A [primeira nota do projeto](../docs/release/notes/2026-11-28_base_cooperchip_stitch_blue.md) registra as versões e os testes isolados.
@@ -9,3 +9,5 @@
 - **Validação local.** Solução compilada com o SDK 10.0.404. A Home respondeu via Kestrel com o perfil local `Self-Hosting-Development`. O Chrome renderizou 320, 390, 800 e 1440 px sem rolagem horizontal. A busca por SSOT, os menus, o retorno de foco com Escape e a abertura do cartão de IA foram exercitados em 390 e 1440 px.
 - **Abertura aprovada.** Carlos aprovou o cabeçalho e a abertura da Home em desktop e mobile. O commit `3974b49` reuniu a Home, o estado da sessão e a atualização da skill Environment em `newfeature`.
 - **Validação do carrossel.** O carrossel exibe os cinco vídeos do briefing. No Chrome, foram verificadas as cinco miniaturas, a navegação circular, a pausa e a retomada. O quarto vídeo recebeu o início em 0:18 e reproduziu no player incorporado. As capturas de 1440 × 900 e 390 × 844 estão em `artifacts/revisao/youtube-stitch-blue-20261129/`, fora do Git.
+- **Carrossel aprovado.** Carlos aprovou a seção Cooperchip no YouTube em desktop e mobile. O commit `b5473ad` registrou a entrega em `newfeature`.
+- **Validação da Academy.** As quatro trilhas do briefing aparecem após o carrossel. No Chrome, a grade apresentou duas colunas em 800 e 1440 px e uma coluna em 320 e 390 px. Foram verificados os atalhos do menu, o foco pelo teclado em “Explorar trilhas” e a ausência de rolagem horizontal. As capturas estão em `artifacts/revisao/academy-stitch-blue-20261129/`, fora do Git.

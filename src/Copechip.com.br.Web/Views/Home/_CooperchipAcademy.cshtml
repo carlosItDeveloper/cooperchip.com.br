@@ -1,0 +1,29 @@
+@{
+    var icons = Url.Content("~/portal.svg");
+    var tracks = new (string Title, string Description, string Icon)[]
+    {
+        ("Backend com .NET + C#", "Construa APIs e aplicações com .NET 10 e C#, com foco em arquitetura, persistência e testes.", "layers-small"),
+        ("Angular + TypeScript", "Desenvolva interfaces com componentes, formulários e integração com APIs.", "grid"),
+        ("SDD (Spec-Driven Development)", "Escreva especificações e critérios de aceitação que orientem a implementação, os testes e a revisão.", "book-small"),
+        ("Harness do Jeito Certo", "Monte, passo a passo, um conjunto de verificações sob medida para revisar e validar o trabalho com IA.", "shield-check")
+    };
+}
+<section id="cooperchip-academy" class="portal-academy" aria-labelledby="academy-title" tabindex="-1">
+    <div class="portal-width academy-layout">
+        <div class="academy-intro">
+            <h2 id="academy-title">Cooperchip <span>Academy</span></h2>
+            <p>Aprenda a construir aplicações com .NET e Angular, escrever especificações que guiam o desenvolvimento e validar o trabalho com IA.</p>
+            <a class="action primary" href="#trilhas-academy">Explorar trilhas <svg aria-hidden="true"><use href="@(icons)#arrow"/></svg></a>
+        </div>
+        <ul id="trilhas-academy" class="academy-tracks" aria-label="Trilhas da Cooperchip Academy" tabindex="-1">
+            @foreach (var track in tracks)
+            {
+                <li class="academy-track">
+                    <span class="stitch-icon academy-icon" aria-hidden="true"><svg><use href="@(icons)#@track.Icon"/></svg></span>
+                    <h3>@track.Title</h3>
+                    <p>@track.Description</p>
+                </li>
+            }
+        </ul>
+    </div>
+</section>
