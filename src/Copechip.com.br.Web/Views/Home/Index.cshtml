@@ -1,5 +1,57 @@
 @{
-    ViewData["Title"] = "Início";
+    ViewData["Title"] = "Portal Cooperchip";
+    var icons = Url.Content("~/portal.svg");
+    var offers = new[]
+    {
+        new { Id = "ia", Art = "network", Name = "IA aplicada", Summary = "Harness, skills e governança", Detail = "Estruturamos o trabalho com IA a partir de especificações (SDD). Uma fonte única da verdade (SSOT) registra as decisões, as skills orientam cada tarefa e o harness reúne as verificações que sustentam a revisão humana." },
+        new { Id = "arquitetura", Art = "layers", Name = "Arquitetura de software", Summary = "SOLID, DDD e CQRS", Detail = "Orientamos decisões de arquitetura, refatoração e testes. Desenvolvemos projetos do zero e oferecemos consultoria para sistemas existentes." },
+        new { Id = "cursos", Art = "book", Name = "Cursos sob medida", Summary = "Spec-Driven Development", Detail = "Preparamos treinamentos para a sua equipe, com prática de desenvolvimento guiado por especificações e exemplos do seu contexto." },
+        new { Id = "mentoria", Art = "terminal", Name = "Mentoria .NET 10", Summary = "C# e colaboração com IA", Detail = "Trabalhamos com sua equipe em decisões de implementação em .NET 10 e no uso da IA como parceira no desenvolvimento." }
+    };
 }
-
-<h1>Copechip.com.br</h1>
+@section Head {
+    <link rel="stylesheet" href="@Url.Content("~/css/stitch-blue-theme.css")">
+    <link rel="stylesheet" href="@Url.Content("~/css/portal-home.css")">
+    <script defer src="@Url.Content("~/js/portal-home.js")"></script>
+}
+@section Header {
+    @await Html.PartialAsync("_PortalHeader")
+}
+<section class="portal-hero" aria-labelledby="portal-title">
+    <div class="portal-width hero-layout">
+        <div class="hero-copy">
+            <h1 id="portal-title">Portal<br><span>Cooperchip</span></h1>
+            <p>Consultoria em software, IA aplicada e formação técnica para sua equipe.</p>
+            <div class="hero-actions">
+                <button class="action primary" type="button" data-panel="servicos" aria-controls="servicos" aria-expanded="false">Conheça os serviços <svg aria-hidden="true"><use href="@(icons)#arrow"/></svg></button>
+                <button class="action secondary" type="button" data-panel="academy" aria-controls="academy" aria-expanded="false">Explore os cursos <svg aria-hidden="true"><use href="@(icons)#book-small"/></svg></button>
+            </div>
+            <ul class="hero-topics" aria-label="Práticas de engenharia">
+                <li><svg aria-hidden="true"><use href="@(icons)#layers-small"/></svg>Especificações (SDD)</li>
+                <li><svg aria-hidden="true"><use href="@(icons)#book-small"/></svg>Fonte única (SSOT)</li>
+                <li><svg aria-hidden="true"><use href="@(icons)#grid"/></svg>Governança</li>
+            </ul>
+        </div>
+        <div class="offer-grid">
+            @foreach (var offer in offers)
+            {
+                <details class="offer @offer.Art" id="@offer.Id">
+                    <summary>
+                        @if (offer.Id == "ia")
+                        {
+                            <img class="hologram" src="@Url.Content("~/img/ia-holograma.svg")" width="320" height="210" alt="">
+                        }
+                        else
+                        {
+                            <svg class="offer-art" viewBox="0 0 180 100" aria-hidden="true"><use href="@(icons)#art-@offer.Art"/></svg>
+                        }
+                        <span class="offer-name">@offer.Name</span>
+                        <span class="offer-summary">@offer.Summary</span>
+                        <span class="offer-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <p>@offer.Detail</p>
+                </details>
+            }
+        </div>
+    </div>
+</section>

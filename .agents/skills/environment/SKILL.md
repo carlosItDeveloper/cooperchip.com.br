@@ -49,7 +49,15 @@ try {
 dotnet build Copechip.com.br.slnx
 ```
 
-Para compilar apenas o Web, use `dotnet build Copechip.com.br.Web/Copechip.com.br.Web.csproj` a partir de `src/`. Para iniciar o MVC em uma execução autorizada, use `dotnet run --project Copechip.com.br.Web` no mesmo diretório. Confirme o perfil e a porta no checkout em uso. O [README do Web](../../../src/Copechip.com.br.Web/README.md) explica a geração do CSS e dos arquivos de distribuição.
+Para compilar apenas o Web, use `dotnet build Copechip.com.br.Web/Copechip.com.br.Web.csproj` a partir de `src/`. O [README do Web](../../../src/Copechip.com.br.Web/README.md) explica a geração do CSS e dos arquivos de distribuição.
+
+Para iniciar o MVC com Kestrel em `Development`, use o perfil padrão do Cooperchip, `Self-Hosting-Development`. No Visual Studio, selecione esse nome no projeto Web. Na CLI, execute a partir de `src/`:
+
+```powershell
+dotnet run --project Copechip.com.br.Web --launch-profile Self-Hosting-Development
+```
+
+O perfil fica em `Copechip.com.br.Web/Properties/launchSettings.json`, arquivo local ignorado pelo Git. Em um checkout novo, configure o perfil com `commandName` igual a `Project` e `ASPNETCORE_ENVIRONMENT` igual a `Development`. Consulte `applicationUrl` no perfil local para identificar a porta.
 
 ## Validação e dados
 

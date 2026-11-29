@@ -1,0 +1,83 @@
+@{
+    var icons = Url.Content("~/portal.svg");
+    var groups = new[]
+    {
+        new { Id = "inicio", Name = "Portal", Intro = "Conheça a Cooperchip.", Links = new[] { ("Página inicial", "#principal") } },
+        new { Id = "servicos", Name = "Serviços", Intro = "Consultoria para decisões de arquitetura e uso de IA em software.", Links = new[] { ("Arquitetura de software", "#arquitetura"), ("IA aplicada", "#ia") } },
+        new { Id = "academy", Name = "Academy", Intro = "Formação técnica pensada para o contexto da sua equipe.", Links = new[] { ("Cursos sob medida", "#cursos"), ("Mentoria .NET 10", "#mentoria") } },
+        new { Id = "conteudo", Name = "Conteúdo", Intro = "Acompanhe as aulas e demonstrações em vídeo.", Links = new[] { ("Assistir à aula no YouTube", "https://www.youtube.com/watch?v=rztXbf3mpUE") } }
+    };
+}
+<a class="skip-link" href="#principal">Pular para o conteúdo</a>
+<div class="portal-strip">
+    <div class="portal-width">
+        <span><svg aria-hidden="true"><use href="@(icons)#globe"/></svg>cooperchip.com.br</span>
+        <a href="@groups[3].Links[0].Item2"><svg aria-hidden="true"><use href="@(icons)#play"/></svg>YouTube <span aria-hidden="true">↗</span></a>
+    </div>
+</div>
+<header class="portal-header">
+    <nav class="portal-width portal-nav" aria-label="Navegação principal">
+        <a class="portal-brand" href="@Url.Action("Index", "Home")" aria-label="Cooperchip, início">
+            <svg viewBox="0 0 44 44" aria-hidden="true"><use href="@(icons)#brand"/></svg><span>Cooperchip</span>
+        </a>
+        <div class="nav-sections">
+            @foreach (var group in groups.Skip(1))
+            {
+                <button type="button" data-panel="@group.Id" aria-expanded="false" aria-controls="@group.Id">@group.Name <svg aria-hidden="true"><use href="@(icons)#chevron"/></svg></button>
+            }
+        </div>
+        <button type="button" class="contact-trigger" data-panel="contato" aria-controls="contato" aria-expanded="false">Fale conosco <span aria-hidden="true">↗</span></button>
+        <div class="nav-tools">
+            <button type="button" data-panel="busca" aria-label="Pesquisar" aria-controls="busca" aria-expanded="false"><svg aria-hidden="true"><use href="@(icons)#search"/></svg></button>
+            <button type="button" data-panel="navegacao" aria-label="Menu geral" aria-controls="navegacao" aria-expanded="false"><svg aria-hidden="true"><use href="@(icons)#menu"/></svg></button>
+        </div>
+    </nav>
+    @foreach (var group in groups.Skip(1))
+    {
+        <section class="nav-panel" id="@group.Id" aria-labelledby="titulo-@group.Id" hidden>
+            <div class="portal-width panel-layout">
+                <div><h2 tabindex="-1" id="titulo-@group.Id">@group.Name</h2><p>@group.Intro</p></div>
+                <div class="panel-links">
+                    @foreach (var (label, href) in group.Links)
+                    {
+                        <a href="@href">@label <span aria-hidden="true">↗</span></a>
+                    }
+                </div>
+                <button type="button" data-close>Fechar</button>
+            </div>
+        </section>
+    }
+    <section class="nav-panel" id="navegacao" aria-labelledby="titulo-menu" hidden>
+        <div class="portal-width">
+            <div class="panel-title"><h2 tabindex="-1" id="titulo-menu">Navegação geral</h2><button type="button" data-close>Fechar</button></div>
+            <div class="panel-groups">
+                @foreach (var group in groups)
+                {
+                    <div class="panel-links"><h3>@group.Name</h3>
+                        @foreach (var (label, href) in group.Links)
+                        {
+                            <a href="@href" data-search-item>@label</a>
+                        }
+                        @if (group.Id == "inicio")
+                        {
+                            <button type="button" data-panel="contato" aria-controls="contato" aria-expanded="false">Fale conosco</button>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+    <section class="nav-panel" id="busca" aria-labelledby="titulo-busca" hidden>
+        <div class="portal-width">
+            <div class="panel-title"><h2 id="titulo-busca">Pesquisar no Portal Cooperchip</h2><button type="button" data-close>Fechar</button></div>
+            <form role="search"><label for="portal-query">Digite um tema, curso ou artigo</label><div class="search-row"><input id="portal-query" type="search" required><button type="submit">Buscar</button></div></form>
+            <p role="status" class="search-status"></p><ul class="search-results"></ul>
+        </div>
+    </section>
+    <section class="nav-panel" id="contato" aria-labelledby="titulo-contato" hidden>
+        <div class="portal-width">
+            <div class="panel-title"><h2 tabindex="-1" id="titulo-contato">Fale conosco</h2><button type="button" data-close>Fechar</button></div>
+            <p>O canal de contato da Cooperchip será divulgado aqui.</p>
+        </div>
+    </section>
+</header>

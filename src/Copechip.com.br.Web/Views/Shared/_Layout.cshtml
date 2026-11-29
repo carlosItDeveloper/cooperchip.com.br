@@ -3,10 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@ViewData["Title"] | Copechip.com.br</title>
+    <title>@ViewData["Title"] | Cooperchip.com.br</title>
+    @await RenderSectionAsync("Head", required: false)
 </head>
 <body>
-    <main>
+    @await RenderSectionAsync("Header", required: false)
+    <main id="principal" tabindex="-1">
         @RenderBody()
     </main>
 </body>
