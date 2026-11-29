@@ -1,6 +1,9 @@
 # Estado da sessão
 
-**29/11/2026 — Carlos aprovou o rodapé da Home em desktop e mobile e o README da raiz. A [nota de release da Home](../docs/release/notes/2026-11-29_home_portal_cooperchip.md) reúne os aceites desta etapa em `newfeature`.**
+**29/11/2026 — Harmonização Stitch Blue aplicada à seção Cooperchip no YouTube na Home em `newfeature`, após aprovação da referência visual por Carlos. Ver [nota de release](../docs/release/notes/2026-11-29_youtube_stitch_blue_harmonizacao.md). Próxima decisão: revisão visual no navegador (`Self-Hosting-Development`) em desktop e mobile e eventual autorização de push.**
+
+- **Harmonização da seção YouTube.** `_YoutubeCarousel.cshtml` e `portal-youtube.css` foram atualizados para um card-mãe unificado com `.stitch-accent-card` (borda esquerda `3px` em `--stitch-accent-sky`), coluna editorial esquerda com badge oficial, 3 destaques reais do canal e CTA azul Stitch Blue, e palco embutido à direita com padding interno e título reduzido. `portal-youtube.js` e os assets compartilhados Stitch Blue permaneceram intactos. Compilação de `Copechip.com.br.Web.csproj` (SDK `10.0.404`, 0 avisos, 0 erros) e `node --check` em `portal-youtube.js` aprovados.
+- **Home anterior.** Carlos aprovou o rodapé da Home em desktop e mobile e o README da raiz. A [nota de release da Home](../docs/release/notes/2026-11-29_home_portal_cooperchip.md) reúne os aceites anteriores em `newfeature`.
 
 - **Base publicada.** Carlos aprovou o Gate 1. O commit `3051647` publicou governança e documentação em `newfeature`.
 - **Entrega aprovada.** O MVC dispõe do CSS e do JavaScript do Stitch Blue e das três bibliotecas de gráficos. A [primeira nota do projeto](../docs/release/notes/2026-11-28_base_cooperchip_stitch_blue.md) registra as versões e os testes isolados.
