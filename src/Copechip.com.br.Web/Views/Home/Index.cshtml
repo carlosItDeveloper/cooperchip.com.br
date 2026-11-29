@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="@Url.Content("~/css/portal-faq.css")">
     <link rel="stylesheet" href="@Url.Content("~/css/portal-contato.css")">
     <link rel="stylesheet" href="@Url.Content("~/css/portal-blog.css")">
+    <link rel="stylesheet" href="@Url.Content("~/css/portal-footer.css")">
     <script defer src="@Url.Content("~/js/portal-youtube.js")"></script>
 }
 @section Header {
@@ -66,3 +67,6 @@
 @await Html.PartialAsync("_PerguntasFrequentes")
 @await Html.PartialAsync("_Contato")
 @await Html.PartialAsync("_Blog")
+@section Footer {
+    @await Html.PartialAsync("_PortalFooter")
+}

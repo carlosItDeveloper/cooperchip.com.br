@@ -1,0 +1,44 @@
+.portal-footer {
+    padding-top: clamp(32px, 4vw, 64px);
+    border-top: 1px solid #2e4559;
+    background: #081727;
+    color: #f1f6fc;
+}
+.footer-invite {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: 24px;
+    padding: clamp(24px, 3.3vw, 48px);
+    border: 1px solid #386075;
+    border-radius: 14px;
+    background: radial-gradient(ellipse at right, #194756, transparent 67%), #11273c;
+}
+.footer-invite h2 { margin: 0; max-width: 16ch; font-size: clamp(34px, 4vw, 58px); letter-spacing: -.05em; line-height: 1.04; text-wrap: balance; }
+.footer-invite h2 span { color: var(--sea); }
+.footer-invite p, .footer-identity p { color: #c1d1df; line-height: 1.55; }
+.footer-invite p { max-width: 51ch; margin: 16px 0 22px; }
+.footer-invite .action { width: fit-content; min-height: 44px; text-decoration: none; }
+.footer-diagram { width: 100%; max-width: 380px; justify-self: center; }
+.footer-directory { display: grid; grid-template-columns: 1fr 3fr; gap: clamp(24px, 4vw, 64px); padding-block: clamp(36px, 4vw, 64px); }
+.footer-identity p { max-width: 28ch; margin: 12px 0 0; }
+.footer-directory nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.footer-directory h2 { margin: 0 0 10px; font-size: 17px; }
+.footer-directory ul { list-style: none; padding: 0; margin: 0; }
+.footer-directory a, .footer-legal a { display: inline-flex; align-items: center; color: var(--stitch-accent-sky); text-decoration: none; }
+.footer-directory a { padding-block: 6px; font-size: 15px; line-height: 1.4; }
+.footer-directory a:hover, .footer-legal a:hover { color: var(--sea); text-decoration: underline; }
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; padding-block: 16px; border-top: 1px solid #33495b; color: #b3c6d7; }
+.footer-legal a { min-height: 44px; gap: 10px; font-weight: 600; }
+.footer-legal a span { display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid #416477; border-radius: 50%; }
+@media (max-width: 960px) {
+    .footer-directory { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+    .footer-invite, .footer-directory nav { grid-template-columns: 1fr; }
+    .footer-diagram { max-width: 230px; }
+    .footer-directory nav { gap: 18px; }
+    .footer-directory nav > div { padding-top: 18px; border-top: 1px solid #283f52; }
+    .footer-directory h2 { margin-bottom: 4px; }
+    .footer-directory a { min-height: 44px; }
+}

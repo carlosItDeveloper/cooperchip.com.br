@@ -38,8 +38,11 @@
 
     header.addEventListener('click', event => {
         if (event.target.closest('[data-close]')) closePanel();
+    });
+    document.addEventListener('click', event => {
         const link = event.target.closest('a[href^="#"]');
-        if (!link) return;
+        if (!link || !link.closest('.portal-header, .portal-footer')) return;
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         const target = document.getElementById(link.hash.slice(1));
         closePanel(false);
         if (target instanceof HTMLDetailsElement) {

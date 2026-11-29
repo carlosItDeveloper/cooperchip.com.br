@@ -31,7 +31,7 @@
             @foreach (var item in forms)
             {
                 var prefix = $"contato-{item.Id}";
-                <form method="dialog" class="contact-form" aria-labelledby="@(prefix)-titulo" aria-describedby="contato-status">
+                <form method="dialog" class="contact-form" id="@prefix" tabindex="-1" aria-labelledby="@(prefix)-titulo" aria-describedby="contato-status">
                     <h3 id="@(prefix)-titulo">@item.Title</h3>
                     <div class="contact-fields">
                         <div>

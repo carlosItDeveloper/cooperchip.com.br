@@ -2,6 +2,7 @@
 
 ## Histórico do repositório
 
+- **29/11/2026 — Rodapé e documentação da Home.** Carlos aprovou o rodapé em desktop e mobile e o README da raiz. O rodapé reúne os atalhos para serviços, conteúdo e formulários de contato. A [nota de release da Home](release/notes/2026-11-29_home_portal_cooperchip.md) consolida as seções aprovadas e as funcionalidades pendentes.
 - **29/11/2026 — Blog do Portal Cooperchip.** Carlos aprovou em desktop e mobile a seção estática da Home com a prévia “Repository e Unit of Work em C#” e os três temas editoriais.
 - **29/11/2026 — Contato.** Carlos aprovou em desktop e mobile os formulários “Fale conosco” e “Parceria / Consultoria” da Home. O envio aguarda a definição dos destinatários.
 - **29/11/2026 — Perguntas frequentes.** A Home reúne sete perguntas e respostas em um acordeão acessível pelo menu Conteúdo. Carlos aprovou a seção em desktop e mobile.

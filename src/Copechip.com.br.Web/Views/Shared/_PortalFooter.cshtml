@@ -1,0 +1,62 @@
+@{
+    var icons = Url.Content("~/portal.svg");
+    var groups = new[]
+    {
+        (Title: "Portal", Links: new[] { ("Sobre o Portal Cooperchip", "#principal"), ("Perguntas frequentes", "#perguntas-frequentes"), ("Contato", "#contato") }),
+        (Title: "Serviços", Links: new[] { ("Consultoria em arquitetura", "#arquitetura"), ("IA aplicada", "#ia"), ("Cursos sob medida", "#cursos"), ("Mentoria .NET 10", "#mentoria") }),
+        (Title: "Conteúdo", Links: new[] { ("Cooperchip Academy", "#cooperchip-academy"), ("Blog do Portal Cooperchip", "#blog"), ("Cooperchip no YouTube", "#youtube") }),
+        (Title: "Contato", Links: new[] { ("Fale conosco", "#contato-mensagem"), ("Parceria / Consultoria", "#contato-proposta") })
+    };
+}
+<footer class="portal-footer">
+    <div class="portal-width">
+        <section class="footer-invite" aria-labelledby="rodape-convite">
+            <div>
+                <h2 id="rodape-convite">Vamos conversar sobre <span>seu projeto?</span></h2>
+                <p>Conte o que você precisa resolver em arquitetura de software, adoção de IA ou formação técnica.</p>
+                <a class="action primary" href="#contato">Fale com a Cooperchip <svg aria-hidden="true"><use href="@(icons)#arrow"/></svg></a>
+            </div>
+            <svg class="footer-diagram" viewBox="0 0 330 180" fill="none" aria-hidden="true">
+                <g stroke="#548ba6" stroke-linejoin="round">
+                    <path d="m155 90-58-29H65L33 45H12m128 54-48-24H40L13 61m132 52-48 23H58l-29 15m154-74 55-27h28l32-16h21m-120 56 50-24h52m-94 38 55 27h34l22 11"/>
+                    <path stroke-dasharray="3 5" d="m60 105 106-52 109 54-107 53z"/>
+                </g>
+                <g stroke="#7ac7d4" stroke-linejoin="round">
+                    <path fill="#102d42" d="m93 104 71-35 75 37-71 36z"/>
+                    <path fill="#184354" d="m93 88 71-35 75 37-71 36z"/>
+                    <path fill="#123b50" stroke="#8df1ea" d="m93 72 71-36 75 37-71 36z"/>
+                    <path stroke-dasharray="2 4" d="M93 76v24m146-22v24m-71 11v25M164 31V15"/>
+                </g>
+                <use href="@(icons)#brand" x="0" y="0" width="44" height="44" transform="matrix(1.04 .5 -1.04 .5 165 50)"/>
+                <g fill="#071b2e" stroke="#78e3de" stroke-width="1.6">
+                    <circle cx="12" cy="45" r="3"/><circle cx="29" cy="151" r="3"/><circle cx="319" cy="34" r="3"/>
+                    <circle cx="301" cy="66" r="3"/><circle cx="318" cy="142" r="3"/><circle cx="164" cy="15" r="3"/>
+                </g>
+            </svg>
+        </section>
+        <div class="footer-directory">
+            <div class="footer-identity">
+                <div class="portal-brand"><svg aria-hidden="true"><use href="@(icons)#brand"/></svg><span>Cooperchip</span></div>
+                <p>Consultoria em arquitetura de software, IA aplicada e formação técnica.</p>
+            </div>
+            <nav aria-label="Navegação do rodapé">
+                @foreach (var group in groups)
+                {
+                    <div>
+                        <h2>@group.Title</h2>
+                        <ul>
+                            @foreach (var (label, href) in group.Links)
+                            {
+                                <li><a href="@href">@label</a></li>
+                            }
+                        </ul>
+                    </div>
+                }
+            </nav>
+        </div>
+        <div class="footer-legal">
+            <small>© Cooperchip. Todos os direitos reservados.</small>
+            <a href="#top">Voltar ao topo <span aria-hidden="true">↑</span></a>
+        </div>
+    </div>
+</footer>

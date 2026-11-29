@@ -1,6 +1,6 @@
 # Estado da sessão
 
-**29/11/2026 — Carlos aprovou a seção Blog em desktop e mobile e autorizou a publicação em `newfeature`.**
+**29/11/2026 — Carlos aprovou o rodapé da Home em desktop e mobile e o README da raiz. A [nota de release da Home](../docs/release/notes/2026-11-29_home_portal_cooperchip.md) reúne os aceites desta etapa em `newfeature`.**
 
 - **Base publicada.** Carlos aprovou o Gate 1. O commit `3051647` publicou governança e documentação em `newfeature`.
 - **Entrega aprovada.** O MVC dispõe do CSS e do JavaScript do Stitch Blue e das três bibliotecas de gráficos. A [primeira nota do projeto](../docs/release/notes/2026-11-28_base_cooperchip_stitch_blue.md) registra as versões e os testes isolados.
@@ -18,3 +18,4 @@
 - **Contato aprovado.** Carlos aprovou os formulários em desktop e mobile. O commit `883ac21` registrou a entrega em `newfeature`.
 - **Validação do Blog.** A Home apresenta uma prévia estática de artigo e três temas editoriais após Contato. As páginas de leitura aguardam definição. No Chrome, foram verificados o acesso pelo menu com teclado e a disposição dos cards em 320, 390, 800 e 1440 px. As capturas estão em `artifacts/revisao/blog-stitch-blue-20261129/`, fora do Git.
 - **Etapa futura.** A persistência do Blog prevê EF Core, Repository e Unit of Work. Carlos reservou a instalação de xUnit e a criação de testes em `tests/` para uma missão posterior.
+- **Validação do rodapé.** No Chrome, o rodapé foi verificado em 320, 390, 800 e 1440 px. Pelo teclado, foram exercitados o convite para a seção Contato, a abertura do serviço de arquitetura, os atalhos para os dois formulários e o retorno ao topo. As capturas de desktop e mobile estão em `artifacts/revisao/rodape-stitch-blue-20261129/`, fora do Git.
