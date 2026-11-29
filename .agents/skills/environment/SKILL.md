@@ -54,4 +54,5 @@ Para compilar apenas o Web, use `dotnet build Copechip.com.br.Web/Copechip.com.b
 - Escolha a verificação de acordo com a mudança. Para documentos, confira links, caminhos, exemplos, UTF-8 e o diff. Para JavaScript, `node --check` verifica sintaxe. Para o MVC, compile e exercite a rota afetada quando autorizado.
 - `tests/` está reservado a testes futuros. Atualize esta skill quando a solução ganhar seu primeiro projeto de testes.
 - A solução atual reúne Domain, Infrastructure e Web. Comandos EF Core devem ser documentados quando houver um contexto real, projeto de migrations e host de inicialização definidos. Antes de alterar banco, confirme ambiente, alvo e autorização.
-- Proteja secrets, tokens e configurações locais. Em validações com artefatos isolados, use `artifacts/` na raiz do checkout e preserve as evidências necessárias.
+- Proteja secrets, tokens e configurações locais.
+- Use `artifacts/` na raiz do checkout para testes isolados e backups provisórios. Ao concluir o trabalho, descarte os arquivos que você criou assim que deixarem de ser necessários. Se um backup ainda servir para recuperação ou uma evidência estiver em revisão, preserve o arquivo e indique quando poderá ser descartado. Limite a limpeza aos caminhos da própria tarefa.

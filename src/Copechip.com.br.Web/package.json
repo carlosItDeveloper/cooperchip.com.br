@@ -5,6 +5,9 @@
     "build": "node frontend/copy-vendor-assets.mjs && tailwindcss --input frontend/tailwind.css --output wwwroot/generated/tailwind.css --minify"
   },
   "dependencies": {
+    "apexcharts": "8.9.2",
+    "chart.js": "4.6.2",
+    "echarts": "6.1.0",
     "sweetalert2": "11.26.26",
     "tom-select": "2.7.0"
   },

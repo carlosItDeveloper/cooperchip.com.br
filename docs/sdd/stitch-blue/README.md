@@ -15,4 +15,4 @@ Stitch Blue reúne os contratos de apresentação e interação que podem ser re
 
 Antes de criar uma primitiva, confronte a regra, a orientação da skill e a implementação. Se houver uma tela consumidora, confira seu comportamento. Registre divergências no Discovery. Quando um padrão local demonstrar utilidade recorrente e houver decisão de promovê-lo, alinhe Constituição, skill e os assets afetados.
 
-Nesta revisão, os links de CSS e JS apontam para os arquivos locais em preparação para o Gate 2. A pasta de referências visuais contém somente o marcador de diretório. O [estado da sessão](../../../.agents/SESSION_STATE.md) acompanha a adoção no Cooperchip.
+A pasta de referências visuais contém somente o marcador de diretório. O [estado da sessão](../../../.agents/SESSION_STATE.md) acompanha a adoção no Cooperchip.

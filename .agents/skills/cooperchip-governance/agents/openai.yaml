@@ -1,0 +1,4 @@
+interface:
+  display_name: "Governança do Cooperchip"
+  short_description: "Retomada de etapas, handoffs e notas de release"
+  default_prompt: "Use $cooperchip-governance para preparar um handoff do Cooperchip com as evidências e a próxima decisão."

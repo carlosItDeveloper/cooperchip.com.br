@@ -382,6 +382,9 @@ MigrationBackup/
 !/docs/release/
 /docs/release/*
 !/docs/release/*.md
+!/docs/release/notes/
+/docs/release/notes/*
+!/docs/release/notes/*.md
 
 
 
@@ -425,6 +428,7 @@ MigrationBackup/
 dotnet10/src/FrontendMvc/GalLabBlog/wwwroot/mediamanager/temp/
 
 # Ferramentas locais na raiz do repositório
+/temp/
 /.agent/
 /.agents/**
 !/.agents/ATTENTION_INDEX.md
@@ -432,6 +436,10 @@ dotnet10/src/FrontendMvc/GalLabBlog/wwwroot/mediamanager/temp/
 !/.agents/WORKSPACE_EXECUTOR_PROTOCOL.md
 !/.agents/POINTER_CHECKPOINT.md
 !/.agents/skills/
+!/.agents/skills/cooperchip-governance/
+!/.agents/skills/cooperchip-governance/SKILL.md
+!/.agents/skills/cooperchip-governance/agents/
+!/.agents/skills/cooperchip-governance/agents/openai.yaml
 !/.agents/skills/environment/
 !/.agents/skills/environment/SKILL.md
 !/.agents/skills/stitch-blue-theme/
