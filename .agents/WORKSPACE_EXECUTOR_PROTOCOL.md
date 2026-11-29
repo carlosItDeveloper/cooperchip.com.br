@@ -15,6 +15,14 @@ Em modo Read-Write, declare os arquivos ou a área a alterar, a finalidade e com
 3. Push, merge e criação de branch exigem autorização expressa. Para um push autorizado, confira o destino e todos os commits que sairiam. Publique somente o intervalo aprovado e confirme o SHA remoto e a divergência após o envio.
 4. Preserve o trabalho rastreado e não rastreado. Evite `git add .` e `git add -A`. Descarte, reset, clean, stash, rebase, amend, force-push e remoção de locks exigem análise do caso e autorização própria. Investigue o processo proprietário antes de tocar em um lock.
 
+### Promoções para `release` e `main`
+
+A autorização para publicar em `newfeature` termina nessa branch. Cada promoção exige aprovação expressa de Carlos para a origem, o destino e o intervalo de commits.
+
+1. Confira as referências remotas atuais e os commits do intervalo. Verifique se a ponta do destino é ancestral do SHA de origem aprovado com `git merge-base --is-ancestor <SHA-destino> <SHA-origem-aprovado>`. Se a verificação falhar, declare STOP e informe a Carlos as referências e o motivo.
+2. Com a branch local de destino na mesma revisão do destino remoto conferido, execute `git merge --ff-only <SHA-origem-aprovado>`. Commit direto em `release` ou `main`, ou push que contorne essa promoção, exige STOP. Se o fast-forward falhar ou a base conferida mudar, interrompa a operação. Preserve os históricos e apresente a divergência a Carlos.
+3. Quando o push estiver autorizado, publique somente a branch de destino e confira se o SHA remoto corresponde ao SHA aprovado.
+
 ## Ambiente e evidência
 
 Use a [skill de ambiente](skills/environment/SKILL.md) para os comandos. Acesso a secrets, alteração de configuração sensível, migration, escrita em banco e deploy exigem autorização específica. Registre resultados sem expor valores sensíveis. Preserve processos iniciados por Carlos. Ao concluir um teste local autorizado, encerre apenas os processos que iniciou para ele.

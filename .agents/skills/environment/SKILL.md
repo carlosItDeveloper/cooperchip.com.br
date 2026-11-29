@@ -20,6 +20,8 @@ git diff --cached --name-status
 
 O `origin` esperado é `https://github.com/carlosItDeveloper/cooperchip.com.br.git`. A branch de trabalho é `newfeature` e a principal é `main`. Se o repositório divergir, interrompa a operação e informe o destino encontrado. Consulte o estado remoto pelo plugin GitHub quando necessário. Siga o [protocolo de Git](../../WORKSPACE_EXECUTOR_PROTOCOL.md) para revisão e publicação nominal autorizada.
 
+Publicar em `newfeature` autoriza somente essa branch. Para promover a `release` ou `main`, confirme com Carlos a origem, o destino e o intervalo aprovados. Na branch de destino, use exclusivamente `git merge --ff-only <SHA-aprovado>`. Se os históricos divergirem, interrompa a promoção e apresente a divergência a Carlos.
+
 ## SDK, frontend e execução
 
 O [global.json](../../../src/global.json) define a base `10.0.404`, `latestFeature` e SDK estável da linha 10.0. O repositório se chama `cooperchip.com.br` e o prefixo dos projetos na solução é `Copechip.com.br`.
