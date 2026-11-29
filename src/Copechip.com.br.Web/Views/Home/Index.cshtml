@@ -13,6 +13,8 @@
     <link rel="stylesheet" href="@Url.Content("~/css/stitch-blue-theme.css")">
     <link rel="stylesheet" href="@Url.Content("~/css/portal-home.css")">
     <script defer src="@Url.Content("~/js/portal-home.js")"></script>
+    <link rel="stylesheet" href="@Url.Content("~/css/portal-youtube.css")">
+    <script defer src="@Url.Content("~/js/portal-youtube.js")"></script>
 }
 @section Header {
     @await Html.PartialAsync("_PortalHeader")
@@ -55,3 +57,4 @@
         </div>
     </div>
 </section>
+@await Html.PartialAsync("_YoutubeCarousel")

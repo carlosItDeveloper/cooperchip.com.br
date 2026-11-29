@@ -1,0 +1,54 @@
+@{
+    var videos = new (string Id, string Title, int Start)[]
+    {
+        ("rztXbf3mpUE", "Spec-Driven Development na Prática #2: Front-end MVC .NET 10 com Identity, JWT e CRUD", 0),
+        ("EL96B6zE__I", "Spec-Driven Development na prática: .NET 10 + IA criando uma API com arquitetura", 0),
+        ("Qetmd5ZzL84", "Program.cs limpo no .NET: Extension Method, DI e AntiGravity 2.0 na prática", 0),
+        ("0aI4aHkJTio", "Antigravity IDE 2.0 na prática: ele criou meus testes xUnit em 2 minutos", 18),
+        ("pdMHnTHHevw", "Cadê a IDE do Antigravity? IA, Codex e a retomada do PROJEEM", 0)
+    };
+    var icons = Url.Content("~/portal.svg");
+}
+<section id="youtube" class="portal-youtube" tabindex="-1" aria-labelledby="youtube-title">
+    <div class="portal-width youtube-layout">
+        <div class="youtube-copy">
+            <h2 id="youtube-title">Cooperchip no <span>YouTube</span></h2>
+            <p>Explore as aulas e demonstrações do Portal Cooperchip no YouTube.</p>
+            <a class="action secondary channel-link" href="https://www.youtube.com/@@portalcooperchip">Visitar o canal <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="video-deck" role="region" aria-label="Aulas e demonstrações" aria-roledescription="carrossel">
+            @for (var i = 0; i < videos.Length; i++)
+            {
+                var video = videos[i];
+                var watch = $"https://www.youtube.com/watch?v={video.Id}" + (video.Start > 0 ? $"&t={video.Start}s" : "");
+                <article class="video-slide" aria-label="@(i + 1) de @videos.Length" aria-roledescription="slide" data-video="@video.Id" data-start="@video.Start">
+                    <div class="video-screen">
+                        <a class="video-poster" href="@watch" aria-label="Reproduzir @video.Title">
+                            <img loading="lazy" width="1280" height="720" src="@Url.Content($"~/img/youtube/{video.Id}.jpg")" alt="">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                    <div class="video-caption">
+                        <span class="video-count">Vídeo @(i + 1) de @videos.Length</span>
+                        <h3>@video.Title</h3>
+                        <a class="video-source" href="@watch">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            }
+            <div class="video-controls" hidden>
+                <button type="button" class="video-rotation">Pausar rotação</button>
+                <div class="video-indicators" role="group" aria-label="Selecionar vídeo">
+                    @for (var i = 0; i < videos.Length; i++)
+                    {
+                        <button type="button" aria-label="Vídeo @(i + 1): @videos[i].Title"></button>
+                    }
+                </div>
+                <div class="video-arrows">
+                    <button type="button" aria-label="Vídeo anterior" data-step="-1"><svg aria-hidden="true"><use href="@(icons)#arrow"/></svg></button>
+                    <button type="button" aria-label="Próximo vídeo" data-step="1"><svg aria-hidden="true"><use href="@(icons)#arrow"/></svg></button>
+                </div>
+            </div>
+            <span class="video-announcement" role="status"></span>
+        </div>
+    </div>
+</section>

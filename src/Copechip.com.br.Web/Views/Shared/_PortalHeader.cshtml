@@ -5,14 +5,14 @@
         new { Id = "inicio", Name = "Portal", Intro = "Conheça a Cooperchip.", Links = new[] { ("Página inicial", "#principal") } },
         new { Id = "servicos", Name = "Serviços", Intro = "Consultoria para decisões de arquitetura e uso de IA em software.", Links = new[] { ("Arquitetura de software", "#arquitetura"), ("IA aplicada", "#ia") } },
         new { Id = "academy", Name = "Academy", Intro = "Formação técnica pensada para o contexto da sua equipe.", Links = new[] { ("Cursos sob medida", "#cursos"), ("Mentoria .NET 10", "#mentoria") } },
-        new { Id = "conteudo", Name = "Conteúdo", Intro = "Acompanhe as aulas e demonstrações em vídeo.", Links = new[] { ("Assistir à aula no YouTube", "https://www.youtube.com/watch?v=rztXbf3mpUE") } }
+        new { Id = "conteudo", Name = "Conteúdo", Intro = "Acompanhe as aulas e demonstrações em vídeo.", Links = new[] { ("Cooperchip no YouTube", "#youtube") } }
     };
 }
 <a class="skip-link" href="#principal">Pular para o conteúdo</a>
 <div class="portal-strip">
     <div class="portal-width">
         <span><svg aria-hidden="true"><use href="@(icons)#globe"/></svg>cooperchip.com.br</span>
-        <a href="@groups[3].Links[0].Item2"><svg aria-hidden="true"><use href="@(icons)#play"/></svg>YouTube <span aria-hidden="true">↗</span></a>
+        <a href="https://www.youtube.com/@@portalcooperchip"><svg aria-hidden="true"><use href="@(icons)#play"/></svg>YouTube <span aria-hidden="true">↗</span></a>
     </div>
 </div>
 <header class="portal-header">
