@@ -1,0 +1,41 @@
+@{
+    var icons = Url.Content("~/portal.svg");
+}
+<section id="blog" class="portal-blog" aria-labelledby="blog-titulo" tabindex="-1">
+    <div class="portal-width">
+        <header class="blog-intro">
+            <h2 id="blog-titulo">Blog do Portal <span>Cooperchip</span></h2>
+            <p>Artigos práticos sobre arquitetura de software, desenvolvimento com .NET e Angular e colaboração com IA.</p>
+        </header>
+        <article class="blog-feature stitch-accent-card accent-info" aria-labelledby="blog-destaque">
+            <div>
+                <p class="blog-preview" id="blog-previa">Prévia de artigo</p>
+                <h3 id="blog-destaque">Repository e Unit of Work em C#</h3>
+                <p>Como delimitar uma operação de negócio e coordenar as alterações que precisam ser gravadas juntas.</p>
+                <button class="action secondary" type="button" disabled aria-describedby="blog-previa blog-status">Ler artigo</button>
+            </div>
+            <svg class="blog-cover" viewBox="0 0 180 100" aria-hidden="true"><use href="@(icons)#art-book"/></svg>
+        </article>
+        <ul class="blog-topics" aria-label="Temas do blog">
+            <li>
+                <svg aria-hidden="true"><use href="@(icons)#layers-small"/></svg>
+                <h3>Arquitetura de Software</h3>
+                <p>SOLID, Clean Architecture, Design Patterns, DDD e CQRS aplicados a decisões de projeto.</p>
+            </li>
+            <li>
+                <svg aria-hidden="true"><use href="@(icons)#code"/></svg>
+                <h3>.NET e Angular na prática</h3>
+                <p>Exemplos em C#, ASP.NET Core, Angular e TypeScript, com foco em implementação, testes e refatoração.</p>
+            </li>
+            <li>
+                <svg aria-hidden="true"><use href="@(icons)#shield-check"/></svg>
+                <h3>IA, SDD e Harness</h3>
+                <p>Como escrever especificações, colaborar com IA e verificar as entregas da equipe.</p>
+            </li>
+        </ul>
+        <div class="blog-access">
+            <button class="action secondary" type="button" disabled aria-describedby="blog-status">Acessar o blog</button>
+            <small class="stitch-form-hint" id="blog-status">Blog em preparação.</small>
+        </div>
+    </div>
+</section>

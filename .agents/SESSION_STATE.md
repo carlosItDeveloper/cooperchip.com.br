@@ -1,6 +1,6 @@
 # Estado da sessão
 
-**29/11/2026 — Carlos aprovou a seção Contato em desktop e mobile e autorizou a publicação em `newfeature`.**
+**29/11/2026 — Carlos aprovou a seção Blog em desktop e mobile e autorizou a publicação em `newfeature`.**
 
 - **Base publicada.** Carlos aprovou o Gate 1. O commit `3051647` publicou governança e documentação em `newfeature`.
 - **Entrega aprovada.** O MVC dispõe do CSS e do JavaScript do Stitch Blue e das três bibliotecas de gráficos. A [primeira nota do projeto](../docs/release/notes/2026-11-28_base_cooperchip_stitch_blue.md) registra as versões e os testes isolados.
@@ -15,3 +15,6 @@
 - **Validação de Perguntas frequentes.** O acordeão reúne as sete perguntas e respostas do briefing. No Chrome, foram verificadas as larguras de 320, 390, 800 e 1440 px, o acesso pelo menu, a alternância pelo teclado e o toque em mobile emulado. Os destinos de e-mail e WhatsApp aguardam definição. As capturas estão em `artifacts/revisao/faq-stitch-blue-20261129/`, fora do Git.
 - **FAQ aprovado.** Carlos aprovou o acordeão em desktop e mobile. O commit `de50609` registrou a entrega em `newfeature`.
 - **Validação de Contato.** “Fale conosco” e “Parceria / Consultoria” seguem o briefing. Os campos estão disponíveis para preenchimento e os botões de envio aguardam a definição dos destinos. No Chrome, foram verificados os campos, os rótulos, o formato de e-mail, o foco por teclado e a disposição em 320, 390, 800 e 1440 px. As capturas estão em `artifacts/revisao/contato-stitch-blue-20261129/`, fora do Git.
+- **Contato aprovado.** Carlos aprovou os formulários em desktop e mobile. O commit `883ac21` registrou a entrega em `newfeature`.
+- **Validação do Blog.** A Home apresenta uma prévia estática de artigo e três temas editoriais após Contato. As páginas de leitura aguardam definição. No Chrome, foram verificados o acesso pelo menu com teclado e a disposição dos cards em 320, 390, 800 e 1440 px. As capturas estão em `artifacts/revisao/blog-stitch-blue-20261129/`, fora do Git.
+- **Etapa futura.** A persistência do Blog prevê EF Core, Repository e Unit of Work. Carlos reservou a instalação de xUnit e a criação de testes em `tests/` para uma missão posterior.

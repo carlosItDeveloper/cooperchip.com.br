@@ -2,6 +2,7 @@
 
 ## Histórico do repositório
 
+- **29/11/2026 — Blog do Portal Cooperchip.** Carlos aprovou em desktop e mobile a seção estática da Home com a prévia “Repository e Unit of Work em C#” e os três temas editoriais.
 - **29/11/2026 — Contato.** Carlos aprovou em desktop e mobile os formulários “Fale conosco” e “Parceria / Consultoria” da Home. O envio aguarda a definição dos destinatários.
 - **29/11/2026 — Perguntas frequentes.** A Home reúne sete perguntas e respostas em um acordeão acessível pelo menu Conteúdo. Carlos aprovou a seção em desktop e mobile.
 - **29/11/2026 — Cooperchip Academy.** A Home apresenta quatro trilhas de formação: Backend com .NET + C#, Angular + TypeScript, SDD e Harness do Jeito Certo. Carlos aprovou a grade de quatro cards em desktop e a apresentação em coluna no mobile.
