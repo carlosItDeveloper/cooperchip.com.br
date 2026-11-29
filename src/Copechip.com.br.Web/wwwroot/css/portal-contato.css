@@ -1,0 +1,50 @@
+.portal-contact {
+    scroll-margin-top: 76px;
+    padding-block: clamp(48px, 7vw, 96px);
+    background: #0d1929;
+    border-top: 1px solid #304658;
+    color: #f1f6fc;
+}
+.contact-banner {
+    display: grid;
+    grid-template-columns: 1fr minmax(160px, 26%);
+    align-items: center;
+    gap: 24px;
+    padding: clamp(24px, 3.5vw, 52px);
+    border: 1px solid #36596d;
+    border-radius: 14px;
+    background: radial-gradient(ellipse at top right, #19505a, transparent 65%), linear-gradient(115deg, #11243a, #173247);
+}
+.contact-banner h2 { margin: 0; color: var(--sea); font-size: clamp(38px, 4.3vw, 68px); letter-spacing: -.055em; line-height: 1.03; }
+.contact-banner p { max-width: 52ch; margin: 12px 0 0; font-size: clamp(17px, 1.5vw, 21px); line-height: 1.5; color: #d0ddec; }
+.contact-banner-art { width: 100%; max-width: 270px; justify-self: end; }
+.contact-status { margin: 18px 0; font-size: 14px; }
+.contact-forms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: clamp(20px, 2vw, 32px);
+    border: 1px solid #365169;
+    border-radius: 12px;
+    background: #102235;
+}
+.contact-form + .contact-form { border-color: #315b65; }
+.contact-form h3 { margin: 0; font-size: clamp(21px, 2vw, 28px); line-height: 1.2; letter-spacing: -.025em; }
+.contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.contact-wide { grid-column: 1 / -1; }
+.contact-fields label { display: block; margin-bottom: 6px; font-size: 15px; font-weight: 600; }
+.contact-fields .stitch-input { width: 100%; font-family: inherit; font-size: 16px; }
+.contact-fields input { min-height: 44px; }
+.contact-fields small { display: block; margin-top: 6px; }
+.contact-form button:disabled { align-self: flex-start; margin-top: auto; min-height: 44px; color: #bdcdd9; background: #1b3043; border-color: #435e70; cursor: default; }
+@media (max-width: 760px) {
+    .portal-contact { scroll-margin-top: 64px; }
+    .contact-forms { grid-template-columns: 1fr; gap: 16px; }
+}
+@media (max-width: 540px) {
+    .contact-banner { grid-template-columns: 1fr; }
+    .contact-banner-art { display: none; }
+    .contact-fields { grid-template-columns: 1fr; }
+    .contact-form button:disabled { align-self: stretch; }
+}

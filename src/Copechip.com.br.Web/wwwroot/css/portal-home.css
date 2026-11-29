@@ -36,8 +36,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .portal-nav button { gap: 7px; justify-content: center; min-height: 44px; border: 0; background: transparent; font-weight: 600; font-size: 15px; }
 .nav-sections svg { width: 13px; height: 13px; }
 .portal-nav button:hover, .portal-nav button[aria-expanded="true"] { color: #056993; }
-.portal-nav .contact-trigger { background: #142f47; color: white; padding: 0 18px; border-radius: 7px; }
-.portal-nav .contact-trigger:hover, .portal-nav .contact-trigger[aria-expanded="true"] { background: #21516d; color: white; }
+.portal-nav .contact-trigger { display: inline-flex; align-items: center; min-height: 44px; background: #142f47; color: white; padding: 0 18px; border-radius: 7px; font-weight: 600; font-size: 15px; text-decoration: none; }
+.portal-nav .contact-trigger:hover { background: #21516d; color: white; }
 .contact-trigger span { margin-left: 8px; }
 .nav-tools { border-left: 1px solid #dbe2e7; padding-left: 15px; }
 .nav-tools button { width: 44px; }

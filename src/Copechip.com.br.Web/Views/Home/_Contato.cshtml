@@ -1,0 +1,64 @@
+@{
+    var forms = new (string Id, string Title, string MessageLabel, string Hint, string SubmitLabel)[]
+    {
+        ("mensagem", "Fale conosco", "Sua mensagem", "", "Enviar mensagem"),
+        ("proposta", "Parceria / Consultoria", "Resumo da proposta", "Conte o contexto do projeto, o que precisa resolver e que tipo de apoio procura.", "Enviar proposta")
+    };
+}
+<section id="contato" class="portal-contact" aria-labelledby="contato-titulo" tabindex="-1">
+    <div class="portal-width">
+        <header class="contact-banner">
+            <div>
+                <h2 id="contato-titulo">Contato</h2>
+                <p>Fale com a Cooperchip sobre seu projeto, uma parceria ou uma consultoria para sua equipe.</p>
+            </div>
+            <svg class="contact-banner-art" viewBox="0 0 240 130" fill="none" aria-hidden="true">
+                <g stroke="#407487" stroke-dasharray="3 6">
+                    <path d="M0 83h38l27-22h51m59 26h26l18-16h21M12 101h40l13-12h17"/>
+                </g>
+                <g transform="translate(58 26) rotate(-8 49 27)">
+                    <path d="M0 8a8 8 0 0 1 8-8h85a8 8 0 0 1 8 8v44a8 8 0 0 1-8 8H30L12 75V60H8a8 8 0 0 1-8-8z" fill="#15334e" stroke="#77b6ff" stroke-width="2"/>
+                    <path d="M15 15h53m-53 10h31" stroke="#8ec5fc" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <g transform="translate(114 48) rotate(7 38 26)">
+                    <rect width="82" height="53" rx="8" fill="#11383f" stroke="#71e8db" stroke-width="2"/>
+                    <path d="m3 5 33 24q5 4 10 0L79 5M3 48l24-19m52 19L56 29" stroke="#71e8db" stroke-width="1.6"/>
+                </g>
+            </svg>
+        </header>
+        <p class="contact-status stitch-form-hint" id="contato-status">Envio indisponível enquanto os canais de contato são definidos.</p>
+        <div class="contact-forms">
+            @foreach (var item in forms)
+            {
+                var prefix = $"contato-{item.Id}";
+                <form method="dialog" class="contact-form" aria-labelledby="@(prefix)-titulo" aria-describedby="contato-status">
+                    <h3 id="@(prefix)-titulo">@item.Title</h3>
+                    <div class="contact-fields">
+                        <div>
+                            <label for="@(prefix)-nome">Nome ou empresa</label>
+                            <input class="stitch-input" id="@(prefix)-nome" name="nome" type="text" autocomplete="section-@item.Id name" required>
+                        </div>
+                        <div>
+                            <label for="@(prefix)-email">E-mail</label>
+                            <input class="stitch-input" id="@(prefix)-email" name="email" type="email" autocomplete="section-@item.Id email" required>
+                        </div>
+                        <div class="contact-wide">
+                            <label for="@(prefix)-assunto">Assunto</label>
+                            <input class="stitch-input" id="@(prefix)-assunto" name="assunto" type="text" required>
+                        </div>
+                        <div class="contact-wide">
+                            <label for="@(prefix)-texto">@item.MessageLabel</label>
+                            <textarea class="stitch-input" id="@(prefix)-texto" name="texto" rows="4"
+                                      aria-describedby="@(item.Hint.Length > 0 ? prefix + "-ajuda" : null)" required></textarea>
+                            @if (item.Hint.Length > 0)
+                            {
+                                <small id="@(prefix)-ajuda" class="stitch-form-hint">@item.Hint</small>
+                            }
+                        </div>
+                    </div>
+                    <button type="submit" class="action secondary" disabled aria-describedby="contato-status">@item.SubmitLabel</button>
+                </form>
+            }
+        </div>
+    </div>
+</section>

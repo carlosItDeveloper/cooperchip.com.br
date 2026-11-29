@@ -2,7 +2,7 @@
     var icons = Url.Content("~/portal.svg");
     var groups = new[]
     {
-        new { Id = "inicio", Name = "Portal", Intro = "Conheça a Cooperchip.", Links = new[] { ("Página inicial", "#principal") } },
+        new { Id = "inicio", Name = "Portal", Intro = "Conheça a Cooperchip.", Links = new[] { ("Página inicial", "#principal"), ("Fale conosco", "#contato") } },
         new { Id = "servicos", Name = "Serviços", Intro = "Consultoria para decisões de arquitetura e uso de IA em software.", Links = new[] { ("Arquitetura de software", "#arquitetura"), ("IA aplicada", "#ia") } },
         new { Id = "academy", Name = "Academy", Intro = "Formação técnica pensada para o contexto da sua equipe.", Links = new[] { ("Trilhas da Cooperchip Academy", "#cooperchip-academy"), ("Cursos sob medida", "#cursos"), ("Mentoria .NET 10", "#mentoria") } },
         new { Id = "conteudo", Name = "Conteúdo", Intro = "Acompanhe as aulas em vídeo e tire suas dúvidas sobre a Cooperchip.", Links = new[] { ("Cooperchip no YouTube", "#youtube"), ("Perguntas frequentes", "#perguntas-frequentes") } }
@@ -26,7 +26,7 @@
                 <button type="button" data-panel="@group.Id" aria-expanded="false" aria-controls="@group.Id">@group.Name <svg aria-hidden="true"><use href="@(icons)#chevron"/></svg></button>
             }
         </div>
-        <button type="button" class="contact-trigger" data-panel="contato" aria-controls="contato" aria-expanded="false">Fale conosco <span aria-hidden="true">↗</span></button>
+        <a class="contact-trigger" href="#contato">Fale conosco <span aria-hidden="true">↗</span></a>
         <div class="nav-tools">
             <button type="button" data-panel="busca" aria-label="Pesquisar" aria-controls="busca" aria-expanded="false"><svg aria-hidden="true"><use href="@(icons)#search"/></svg></button>
             <button type="button" data-panel="navegacao" aria-label="Menu geral" aria-controls="navegacao" aria-expanded="false"><svg aria-hidden="true"><use href="@(icons)#menu"/></svg></button>
@@ -58,10 +58,6 @@
                         {
                             <a href="@href" data-search-item>@label</a>
                         }
-                        @if (group.Id == "inicio")
-                        {
-                            <button type="button" data-panel="contato" aria-controls="contato" aria-expanded="false">Fale conosco</button>
-                        }
                     </div>
                 }
             </div>
@@ -72,12 +68,6 @@
             <div class="panel-title"><h2 id="titulo-busca">Pesquisar no Portal Cooperchip</h2><button type="button" data-close>Fechar</button></div>
             <form role="search"><label for="portal-query">Digite um tema, curso ou artigo</label><div class="search-row"><input id="portal-query" type="search" required><button type="submit">Buscar</button></div></form>
             <p role="status" class="search-status"></p><ul class="search-results"></ul>
-        </div>
-    </section>
-    <section class="nav-panel" id="contato" aria-labelledby="titulo-contato" hidden>
-        <div class="portal-width">
-            <div class="panel-title"><h2 tabindex="-1" id="titulo-contato">Fale conosco</h2><button type="button" data-close>Fechar</button></div>
-            <p>O canal de contato da Cooperchip será divulgado aqui.</p>
         </div>
     </section>
 </header>
