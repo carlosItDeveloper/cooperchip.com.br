@@ -1,0 +1,47 @@
+@{
+    var icons = Url.Content("~/portal.svg");
+    var questions = new (string Question, string Answer, string Icon)[]
+    {
+        ("O que o Portal Cooperchip oferece?", "Consultoria em arquitetura de software, apoio técnico a projetos, cursos sob medida e mentoria em .NET 10 e IA aplicada ao desenvolvimento.", "globe"),
+        ("Vocês desenvolvem projetos sob encomenda?", "Assumimos o desenvolvimento apenas de projetos iniciados do zero. Em sistemas existentes, atuamos por meio de consultoria em diagnóstico, refatoração, testes e adoção de IA.", "layers-small"),
+        ("Como a IA entra no trabalho de vocês?", "Usamos IA para analisar opções, apoiar decisões e colaborar na execução. A equipe define os critérios e valida os resultados.", "code"),
+        ("O que é SDD?", "Spec-Driven Development é uma abordagem em que a equipe descreve o comportamento esperado e os critérios de aceitação para orientar a implementação, os testes e a revisão.", "book-small"),
+        ("O que é um harness para desenvolvimento com IA?", "É o conjunto de instruções, ferramentas e verificações que orienta e valida o trabalho assistido por IA. Ele pode começar com as verificações essenciais do projeto e evoluir conforme a equipe aprende onde precisa de mais controle.", "shield-check"),
+        ("O que vou encontrar na Cooperchip Academy?", "Quatro trilhas propostas: Backend com .NET + C#, Angular + TypeScript, SDD e Harness do Jeito Certo.", "grid"),
+        ("Posso solicitar um curso para minha equipe?", "Sim. A proposta é montar o curso de acordo com o nível da equipe, a tecnologia que ela usa e o que precisa aprender para o trabalho do dia a dia.", "book-small")
+    };
+}
+<section id="perguntas-frequentes" class="portal-faq" aria-labelledby="faq-title" tabindex="-1">
+    <div class="portal-width faq-layout">
+        <div class="faq-intro">
+            <h2 id="faq-title">Perguntas <span>frequentes</span></h2>
+            <p>Saiba como funciona a consultoria da Cooperchip, quais temas você pode estudar na Academy e como aplicamos IA em projetos de software.</p>
+        </div>
+        <div class="faq-list">
+            @for (var i = 0; i < questions.Length; i++)
+            {
+                var item = questions[i];
+                <details name="portal-faq" open="@(i == 0)">
+                    <summary>
+                        <svg class="faq-topic-icon" aria-hidden="true"><use href="@(icons)#@item.Icon"/></svg>
+                        @item.Question
+                        <svg class="faq-chevron" aria-hidden="true"><use href="@(icons)#chevron"/></svg>
+                    </summary>
+                    <p>@item.Answer</p>
+                </details>
+            }
+        </div>
+        <aside class="faq-contact" aria-labelledby="faq-contact-title">
+            <svg class="faq-chat" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 4h17v12H9l-5 4v-4H3z M10 20h10l4 4v-4h1V9h-2 M7 8h9 M7 12h6"/>
+            </svg>
+            <h3 id="faq-contact-title">Ainda tem dúvidas?</h3>
+            <p>Conte o que sua equipe precisa resolver ou aprender.</p>
+            <div class="faq-contact-actions">
+                <button class="action secondary" type="button" disabled aria-describedby="faq-contact-status">Enviar e-mail</button>
+                <button class="action secondary" type="button" disabled aria-describedby="faq-contact-status">WhatsApp</button>
+            </div>
+            <small id="faq-contact-status">Canais de contato em definição.</small>
+        </aside>
+    </div>
+</section>

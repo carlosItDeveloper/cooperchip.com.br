@@ -1,6 +1,6 @@
 # Estado da sessão
 
-**29/11/2026 — Carlos aprovou a seção Cooperchip Academy em desktop e mobile e autorizou a publicação em `newfeature`.**
+**29/11/2026 — Carlos aprovou o acordeão de Perguntas frequentes em desktop e mobile e autorizou a publicação em `newfeature`.**
 
 - **Base publicada.** Carlos aprovou o Gate 1. O commit `3051647` publicou governança e documentação em `newfeature`.
 - **Entrega aprovada.** O MVC dispõe do CSS e do JavaScript do Stitch Blue e das três bibliotecas de gráficos. A [primeira nota do projeto](../docs/release/notes/2026-11-28_base_cooperchip_stitch_blue.md) registra as versões e os testes isolados.
@@ -11,3 +11,5 @@
 - **Validação do carrossel.** O carrossel exibe os cinco vídeos do briefing. No Chrome, foram verificadas as cinco miniaturas, a navegação circular, a pausa e a retomada. O quarto vídeo recebeu o início em 0:18 e reproduziu no player incorporado. As capturas de 1440 × 900 e 390 × 844 estão em `artifacts/revisao/youtube-stitch-blue-20261129/`, fora do Git.
 - **Carrossel aprovado.** Carlos aprovou a seção Cooperchip no YouTube em desktop e mobile. O commit `b5473ad` registrou a entrega em `newfeature`.
 - **Validação da Academy.** As quatro trilhas do briefing aparecem após o carrossel. No Chrome, a grade apresentou duas colunas em 800 e 1440 px e uma coluna em 320 e 390 px. Foram verificados os atalhos do menu, o foco pelo teclado em “Explorar trilhas” e a ausência de rolagem horizontal. As capturas estão em `artifacts/revisao/academy-stitch-blue-20261129/`, fora do Git.
+- **Academy aprovada.** Carlos aprovou a seção em desktop e mobile. O commit `9c39791` registrou a entrega em `newfeature`.
+- **Validação de Perguntas frequentes.** O acordeão reúne as sete perguntas e respostas do briefing. No Chrome, foram verificadas as larguras de 320, 390, 800 e 1440 px, o acesso pelo menu, a alternância pelo teclado e o toque em mobile emulado. Os destinos de e-mail e WhatsApp aguardam definição. As capturas estão em `artifacts/revisao/faq-stitch-blue-20261129/`, fora do Git.

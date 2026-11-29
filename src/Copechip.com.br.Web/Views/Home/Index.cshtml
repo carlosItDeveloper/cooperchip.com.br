@@ -15,6 +15,7 @@
     <script defer src="@Url.Content("~/js/portal-home.js")"></script>
     <link rel="stylesheet" href="@Url.Content("~/css/portal-youtube.css")">
     <link rel="stylesheet" href="@Url.Content("~/css/portal-academy.css")">
+    <link rel="stylesheet" href="@Url.Content("~/css/portal-faq.css")">
     <script defer src="@Url.Content("~/js/portal-youtube.js")"></script>
 }
 @section Header {
@@ -60,3 +61,4 @@
 </section>
 @await Html.PartialAsync("_YoutubeCarousel")
 @await Html.PartialAsync("_CooperchipAcademy")
+@await Html.PartialAsync("_PerguntasFrequentes")

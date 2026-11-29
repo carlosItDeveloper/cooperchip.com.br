@@ -2,6 +2,7 @@
 
 ## Histórico do repositório
 
+- **29/11/2026 — Perguntas frequentes.** A Home reúne sete perguntas e respostas em um acordeão acessível pelo menu Conteúdo. Carlos aprovou a seção em desktop e mobile.
 - **29/11/2026 — Cooperchip Academy.** A Home apresenta quatro trilhas de formação: Backend com .NET + C#, Angular + TypeScript, SDD e Harness do Jeito Certo. Carlos aprovou a grade de quatro cards em desktop e a apresentação em coluna no mobile.
 - **29/11/2026 — Cooperchip no YouTube.** A Home reúne cinco aulas do canal em um carrossel Stitch Blue. O visitante pode escolher o vídeo, pausar a rotação e reproduzir a aula na página. Carlos aprovou a seção em desktop e mobile.
 - **28/11/2026 — Gate 2 aprovado.** Tema Stitch Blue adaptado ao MVC, skill de governança e integração de ApexCharts, Chart.js e Apache ECharts. [Primeira nota do Cooperchip Personal](release/notes/2026-11-28_base_cooperchip_stitch_blue.md)
