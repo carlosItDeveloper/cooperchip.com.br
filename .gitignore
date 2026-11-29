@@ -378,8 +378,10 @@ healthchecksdb
 MigrationBackup/
 
 # End of https://www.gitignore.io/api/visualstudio
-!dotnet10/docs/releases/
-!dotnet10/docs/releases/**
+# Notas de release do Cooperchip
+!/docs/release/
+/docs/release/*
+!/docs/release/*.md
 
 
 
@@ -424,7 +426,18 @@ dotnet10/src/FrontendMvc/GalLabBlog/wwwroot/mediamanager/temp/
 
 # Ferramentas locais na raiz do repositório
 /.agent/
-/.agents/
+/.agents/**
+!/.agents/ATTENTION_INDEX.md
+!/.agents/SESSION_STATE.md
+!/.agents/WORKSPACE_EXECUTOR_PROTOCOL.md
+!/.agents/POINTER_CHECKPOINT.md
+!/.agents/skills/
+!/.agents/skills/environment/
+!/.agents/skills/environment/SKILL.md
+!/.agents/skills/stitch-blue-theme/
+!/.agents/skills/stitch-blue-theme/SKILL.md
+!/.agents/skills/stitch-blue-theme/references/
+!/.agents/skills/stitch-blue-theme/references/crud-views.md
 /.codex/
 
 # GalLabSite legado: snapshot somente para auditoria independente
